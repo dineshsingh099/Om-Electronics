@@ -1,0 +1,35 @@
+.head{margin-bottom:28px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.split>img{aspect-ratio:4/3}.split.start{align-items:start}
+section.split+section.split{padding-top:0}
+.banner{background:var(--deep);color:#fff;padding-block:clamp(36px,5vw,72px)}.banner p{margin:0}
+form{display:grid;gap:16px;background:var(--grey);padding:clamp(18px,3vw,32px)}
+label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{width:100%;padding:12px;font:16px Inter,sans-serif;border:1px solid #BCC6D2;background:#fff}
+em{color:#B42318;font-size:.85rem;font-style:normal}
+iframe{display:block;width:100%;aspect-ratio:16/10;border:0;margin:24px 0 10px}
+footer{background:var(--navy);color:#BFDCD9;padding-block:48px}
+.foot{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px}
+.foot h3,.foot h4{color:#fff}.foot a{display:block;color:inherit;text-decoration:none;padding:4px 0}
+.top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:15;width:46px;height:46px;border-radius:50%;border:0;background:var(--accent);color:#fff;cursor:pointer}
+@media(max-width:700px){.split{grid-template-columns:minmax(0,1fr)}}
+.enquiry{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);border-radius:24px}
+section.wrap.enquiry{padding:0;margin-block:var(--pad);overflow:hidden;box-shadow:0 24px 60px rgba(7,47,54,.14)}
+.enquiry aside{background:linear-gradient(150deg,var(--deep),var(--navy));color:#fff;padding:clamp(22px,3.5vw,44px)}
+.enquiry aside a{display:flex;gap:14px;align-items:center;color:#fff;text-decoration:none;margin-top:24px;overflow-wrap:anywhere}
+.enquiry i{display:grid;place-items:center;width:46px;height:46px;flex:none;border-radius:14px;background:rgba(255,255,255,.14)}
+.enquiry small{display:block;color:var(--mint)}
+.enquiry form{background:#fff;display:block;padding:clamp(22px,3.5vw,44px)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fields .wide{grid-column:1/-1}
+.fields label{align-content:start}
+.input{display:flex;gap:10px;align-items:flex-start;padding:0 14px;background:var(--grey);border:1.5px solid transparent;border-radius:12px;transition:.25s}
+.input:focus-within{background:#fff;border-color:var(--accent);box-shadow:0 0 0 4px rgba(13,148,136,.14)}
+.input.bad{border-color:#B42318}
+.input>svg{flex:none;margin-top:15px;color:var(--accent)}
+.input input,.input select,.input textarea{border:0;background:transparent;outline:0;padding:13px 0;min-width:0;resize:vertical}
+.submit{display:flex;justify-content:flex-end;margin-top:22px}
+.mapbox{display:flex;flex-direction:column;align-items:flex-end;margin-bottom:var(--pad)}
+.mapbox iframe{aspect-ratio:auto;height:340px;border-radius:20px;margin:0 0 14px}
+@media(max-width:760px){.enquiry,.fields{grid-template-columns:minmax(0,1fr)}.submit .btn{width:100%}}
+.split>img[src$="signboard.jpg"]{aspect-ratio:auto}

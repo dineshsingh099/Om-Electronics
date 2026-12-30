@@ -1,0 +1,11 @@
+.hero{color:#fff;background:linear-gradient(90deg,rgba(7,47,54,.95),rgba(7,47,54,.75) 45%,rgba(7,47,54,.15)),url(/images/plant.jpg) 70% center/cover;padding-block:clamp(64px,10vw,150px)}
+.hero h1{max-width:13em}.hero h2{font-size:clamp(1.1rem,2vw,1.5rem)}.hero p{max-width:46ch}
+.place{display:flex;gap:8px;align-items:center;margin:32px 0 0;font-size:.9rem}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.why div{border-top:3px solid var(--accent);padding-top:18px}
+.show{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.show img{aspect-ratio:4/3}figcaption{font-weight:600;padding-top:8px}
+.cta{background:var(--accent);color:#fff}
+.cta .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+@media(max-width:700px){.show{grid-template-columns:repeat(2,1fr)}}
+.board{max-width:900px;border-radius:20px}
